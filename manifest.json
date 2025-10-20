@@ -1,0 +1,93 @@
+{
+  "id": "com.vyropromo.app",
+  "name": "Vyro Promo",
+  "short_name": "Vyro",
+  "lang": "pt-BR",
+  "description": "Descubra promoções exclusivas, compare preços e aproveite as melhores ofertas em um só lugar.",
+  "start_url": "https://vyropromo.com.br/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#3531f6",
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "categories": [
+    "shopping",
+    "ecommerce",
+    "ofertas",
+    "cupons"
+  ],
+  "icons": [
+    {
+      "src": "https://vyropromo.com.br/images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://vyropromo.com.br/images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "https://vyropromo.com.br/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://vyropromo.com.br/screenshots/screenshot1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Página inicial do Vyro Promo mostrando ofertas em destaque"
+    },
+    {
+      "src": "https://vyropromo.com.br/screenshots/screenshot2.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Visualização mobile das promoções diárias"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Promoções do Dia",
+      "url": "/promocoes",
+      "icons": [
+        {
+          "src": "https://vyropromo.com.br/images/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Cupons Ativos",
+      "url": "/cupons",
+      "icons": [
+        {
+          "src": "https://vyropromo.com.br/images/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+vyro",
+      "url": "https://vyropromo.com.br/promo?produto=%s"
+    },
+    {
+      "protocol": "web+vyroapp",
+      "url": "https://vyropromo.com.br/app?refer=%s"
+    }
+  ],
+  "prefer_related_applications": false
+}
